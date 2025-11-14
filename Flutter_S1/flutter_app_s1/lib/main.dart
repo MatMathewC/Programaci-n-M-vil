@@ -7,6 +7,8 @@ void main() {
 }
 
 class ApplicacionLanzadorDatos extends StatelessWidget {
+  const ApplicacionLanzadorDatos({super.key});
+
   
   @override
   Widget build(BuildContext context) {
